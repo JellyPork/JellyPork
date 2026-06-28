@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Alex Chang</h1>
 
 <p align="center">
-  <strong>Full Stack / Backend Developer · Computer Science M.Sc. Student · RAG & Automation Builder</strong>
+  <strong>Full Stack / Backend Developer · RAG & Automation Builder</strong>
 </p>
 
 <p align="center">
